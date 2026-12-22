@@ -1,6 +1,6 @@
 # Bài tập Ex04: File quy ước có mà như không
 
-- Họ tên: Võ Nguyễn Quốc Đạt
+- Họ tên: Nguyễn Hoàng Minh Nhật
 - Lớp: HCM_KS24_CNTT1
 - Ngày làm: 22/12/2026
 
